@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<mavlink>
+
+    <include>common.xml</include>
+    <!-- <version>9</version> -->
+    <dialect>8</dialect>
+
+    <messages>
+      <message id="19190" name="TURKUAVZ_TARGET_INFO">
+        <description>Target information.</description>
+        <field type="uint8_t" name="target_found">Target found</field>
+        <field type="uint8_t" name="target_color">Target color</field>
+        <field type="uint8_t" name="target_shape">Target shape</field>
+        <field type="int16_t" name="target_x_dist">Target x distance</field>
+        <field type="int8_t" name="target_y_dist">Target y distance</field>
+      </message>
+    </messages>
+
+</mavlink>
